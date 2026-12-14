@@ -46,6 +46,7 @@
       "prepaymentNoCash": 0.0,
       "prepaymentQrSum": 0,
       "returned": false,
+      "isSaleMarkingWithoutCode": false,
       "giftCards": [
         {
           "name": "123457",
@@ -89,6 +90,7 @@
       "prepaymentNoCash": 0.0,
       "prepaymentQrSum": 0,
       "returned": true,
+      "isSaleMarkingWithoutCode": false,
       "giftCards": [
         {
           "name": "123456",
