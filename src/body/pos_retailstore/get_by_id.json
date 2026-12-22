@@ -27,6 +27,7 @@
   "allowDeleteReceiptPositions": true,
   "syncAgents": true,
   "allowSellMarkedWithoutCode": false,
+  "checkCodeOwner": false,
   "marksCheckMode": "CORRECT_MARKS_ONLY",
   "sendMarksToChestnyZnakOnCloud": false,
   "testChestnyZnakMode": true,
